@@ -30,7 +30,7 @@ class CaseStudyController extends Controller
             Log::error('Failed to fetch case studies: '.$e->getMessage());
 
             return response()->json([
-                'message' => 'An error occurred while fetching case studies.',
+                'message' => 'An error occurred while fetching case studies. '.$e->getMessage(),
             ], 500);
 
         }
