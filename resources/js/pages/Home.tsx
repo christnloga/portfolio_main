@@ -13,7 +13,12 @@ import {
 } from 'react-icons/bi';
 import { BsArrowRight, BsChatRightText, BsEnvelope } from 'react-icons/bs';
 import { FiUser } from 'react-icons/fi';
-import { LuCalendarCheck, LuGitPullRequestArrow } from 'react-icons/lu';
+import {
+    LuArrowUp,
+    LuArrowUpRight,
+    LuCalendarCheck,
+    LuGitPullRequestArrow,
+} from 'react-icons/lu';
 import { PiPaintBrush } from 'react-icons/pi';
 import {
     SiFigma,
@@ -60,7 +65,7 @@ function Home() {
     const services_en = [
         {
             id: 1,
-            title: 'End‑to‑End Product Development',
+            title: '01.End‑to‑End Product Development',
             description:
                 'From concept to deployment, I build complete digital products focused on scalability and market readiness.',
             subTitle: 'What is included:',
@@ -75,7 +80,7 @@ function Home() {
         },
         {
             id: 2,
-            title: 'UX/UI Design',
+            title: '02.UX/UI Design',
             description:
                 'Creating intuitive, high-converting interfaces that bridge the gap between user needs and aesthetic polish.',
             subTitle: 'Deliverables:',
@@ -90,7 +95,7 @@ function Home() {
         },
         {
             id: 3,
-            title: 'Frontend Engineering',
+            title: '03.Frontend Engineering',
             description:
                 'Developing high-performance, visually refined web applications with a focus on speed and responsiveness.',
             subTitle: 'Core technologies:',
@@ -105,7 +110,7 @@ function Home() {
         },
         {
             id: 4,
-            title: 'Systems design',
+            title: '04.Systems design',
             description:
                 'Architecting robust, secure backend infrastructures designed to handle complex logic and rapid growth.',
             subTitle: 'Expertise:',
@@ -240,123 +245,16 @@ function Home() {
             <div className="overflow-x-hidden bg-background">
                 <Header />
 
-                {/* About Me (Bento Layout) */}
-                <section className="relative z-10 flex flex-col items-center py-16 lg:py-28">
-                    <div className="w-full max-w-6xl px-4">
-                        <div className="mb-12 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-                            <h2 className="text-3xl font-bold text-foreground lg:text-5xl">
-                                <span className="bg-linear-to-r from-primary to-purple-500 bg-clip-text text-transparent">
-                                    {t('The Person You Need')}
-                                </span>
-                            </h2>
-                            <Link
-                                href={`/${locale}/about`}
-                                className="group hidden w-fit items-center gap-2 rounded-full border border-border bg-foreground/5 px-5 py-2.5 text-sm font-medium text-foreground backdrop-blur-md transition-all hover:border-primary/50 hover:bg-primary/10 hover:text-primary lg:inline-flex"
-                            >
-                                {t('Read more')}{' '}
-                                <BsArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                            </Link>
-                        </div>
-
-                        <div className="grid gap-4 lg:grid-cols-3 lg:grid-rows-2">
-                            {/* Card 2: Profile summary (Mobile) */}
-                            <div className="group relative col-span-1 flex flex-col items-center justify-center overflow-hidden rounded-[2.5rem] border border-border bg-card p-8 text-center shadow-lg shadow-foreground/5 backdrop-blur-xl transition-all hover:border-purple-500/30 lg:row-span-2 lg:hidden dark:shadow-2xl dark:shadow-black/50">
-                                <div className="absolute bottom-0 left-0 h-1/2 w-full bg-linear-to-t from-purple-500/20 to-transparent opacity-50 transition-opacity duration-700 group-hover:opacity-100" />
-                                <div className="relative z-10 mb-6 size-[140px] overflow-hidden rounded-3xl border-2 border-primary/30 shadow-[0_0_30px_rgba(0,166,244,0.3)]">
-                                    <img
-                                        src="/my-photo-3.jpg"
-                                        alt="Joseph Christ"
-                                        className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
-                                    />
-                                </div>
-                                <h3 className="text-xl font-bold text-foreground">
-                                    Joseph Christ NLOGA
-                                </h3>
-                                <p className="mb-4 font-medium text-primary">
-                                    Solution Architect & UX Engineer
-                                </p>
-                                <p className="text-sm text-muted-foreground">
-                                    Bridging the gap between aesthetic
-                                    excellence and technical scalability.
-                                </p>
-                            </div>
-                            {/* Card 1: Core Philosophy */}
-                            <div className="group relative col-span-1 flex flex-col justify-center overflow-hidden rounded-[2.5rem] border border-border bg-card/80 p-8 shadow-lg shadow-foreground/5 backdrop-blur-xl transition-all hover:border-primary/30 lg:col-span-2 lg:row-span-1 dark:shadow-2xl dark:shadow-black/50">
-                                <div className="absolute top-0 right-0 h-64 w-64 translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-[80px] transition-transform duration-700 group-hover:scale-150" />
-                                <RevealElement>
-                                    <h3 className="mb-4 text-2xl font-bold text-foreground lg:text-3xl">
-                                        {t('Transforming Complex Ideas')}
-                                    </h3>
-                                    <p className="text-lg leading-relaxed text-muted-foreground">
-                                        {t(
-                                            'Behind every complex idea is a real human need. I specialize in breaking down intricate problems into clear, meaningful solutions that prioritize usability and impact. By combining design thinking with engineering expertise, I create products that are genuinely valuable to the people they serve.',
-                                        )}
-                                    </p>
-                                </RevealElement>
-                            </div>
-
-                            {/* Card 2: Profile summary (Desktop) */}
-                            <div className="group relative col-span-1 hidden flex-col items-center justify-center overflow-hidden rounded-[2.5rem] border border-border bg-card p-8 text-center shadow-lg shadow-foreground/5 backdrop-blur-xl transition-all hover:border-purple-500/30 lg:row-span-2 lg:flex dark:shadow-2xl dark:shadow-black/50">
-                                <div className="absolute bottom-0 left-0 h-1/2 w-full bg-linear-to-t from-purple-500/20 to-transparent opacity-50 transition-opacity duration-700 group-hover:opacity-100" />
-                                <div className="relative z-10 mb-6 size-[140px] overflow-hidden rounded-3xl border-2 border-primary/30 shadow-[0_0_30px_rgba(0,166,244,0.3)]">
-                                    <img
-                                        src="/my-photo-3.jpg"
-                                        alt="Joseph Christ"
-                                        className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
-                                    />
-                                </div>
-                                <h3 className="text-xl font-bold text-foreground">
-                                    Joseph Christ NLOGA
-                                </h3>
-                                <p className="mb-4 font-medium text-primary">
-                                    Solution Architect & UX Engineer
-                                </p>
-                                <p className="text-sm text-muted-foreground">
-                                    Bridging the gap between aesthetic
-                                    excellence and technical scalability.
-                                </p>
-                            </div>
-
-                            {/* Card 3: Experience & Approach */}
-                            <div className="group relative col-span-1 flex flex-col justify-center overflow-hidden rounded-[2.5rem] border border-border bg-card/80 p-8 shadow-lg shadow-foreground/5 backdrop-blur-xl transition-all hover:border-purple-500/30 lg:col-span-2 lg:row-span-1 dark:shadow-2xl dark:shadow-black/50">
-                                <div className="absolute bottom-0 left-0 h-64 w-64 -translate-x-1/2 translate-y-1/2 rounded-full bg-purple-500/10 blur-[80px] transition-transform duration-700 group-hover:scale-150" />
-                                <RevealElement>
-                                    <h3 className="mb-4 text-2xl font-bold text-foreground lg:text-3xl">
-                                        Architecture-First Approach
-                                    </h3>
-                                    <p className="leading-relaxed text-muted-foreground">
-                                        With over 7 years of progressive
-                                        experience, I contribute across the full
-                                        product lifecycle. Proficient in
-                                        Laravel, React, and Node.js. I
-                                        prioritize database modeling and system
-                                        design early to eliminate technical debt
-                                        before it starts, ensuring
-                                        high-performance digital solutions.
-                                    </p>
-                                </RevealElement>
-                            </div>
-                            <Link
-                                href={`/${locale}/about`}
-                                className="group mx-auto inline-flex w-fit items-center gap-2 rounded-full border border-border bg-foreground/5 px-5 py-2.5 text-sm font-medium text-foreground backdrop-blur-md transition-all hover:border-primary/50 hover:bg-primary/10 hover:text-primary lg:hidden"
-                            >
-                                {t('Read more')}{' '}
-                                <BsArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                            </Link>
-                        </div>
-                    </div>
-                </section>
-
                 {/* My Stats */}
-                <section className="relative z-10 flex flex-col items-center py-8 lg:py-16">
+                <section className="relative z-10 flex flex-col items-center overflow-hidden">
                     <div className="w-full max-w-6xl px-4">
                         <div className="grid w-full grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-6">
                             {myStats.map((stat) => (
                                 <div
                                     key={stat.id}
-                                    className="group relative overflow-hidden rounded-2xl border border-border bg-card/80 p-6 backdrop-blur-xl transition-all hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_10px_40px_-10px_rgba(0,166,244,0.2)]"
+                                    className="group relative overflow-hidden px-6 py-10 backdrop-blur-xl transition-all hover:scale-105"
                                 >
-                                    <div className="absolute -top-10 -right-10 h-32 w-32 rounded-full bg-purple-500/10 blur-[40px] transition-all group-hover:bg-primary/20" />
+                                    <div className="absolute -top-10 -right-10 h-32 w-32 rounded-full blur-[40px] transition-all group-hover:bg-primary/20" />
                                     <div className="relative z-10 flex flex-col gap-2">
                                         <p className="bg-linear-to-r from-primary to-purple-500 bg-clip-text text-4xl font-bold text-transparent lg:text-5xl">
                                             <CountUp
@@ -386,19 +284,19 @@ function Home() {
                     <div className="w-full max-w-6xl px-4">
                         <div className="w-full cursor-default gap-12 lg:grid lg:grid-cols-12">
                             {/* Left col */}
-                            <div className="col-span-5 mb-8 flex flex-col gap-4 lg:mt-12 lg:mb-0 lg:gap-6">
-                                <div className="flex">
+                            <div className="col-span-7 mb-8 flex flex-col gap-4 lg:mb-0 lg:gap-6">
+                                {/* <div className="flex">
                                     <span className="flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold tracking-wide text-primary uppercase shadow-[0_0_15px_-3px_rgba(0,166,244,0.3)]">
                                         My Services
                                     </span>
-                                </div>
+                                </div> */}
                                 <RevealElement>
-                                    <h2 className="text-3xl font-bold text-foreground capitalize lg:text-5xl/snug">
+                                    <h2 className="text-3xl font-bold text-primary capitalize lg:text-5xl/snug">
                                         Specialized Services
                                     </h2>
                                 </RevealElement>
                                 <RevealElement>
-                                    <p className="text-lg leading-relaxed text-muted-foreground">
+                                    <p className="text leading-relaxed text-muted-foreground">
                                         A holistic approach to digital product
                                         development, covering technical
                                         architecture, full-stack implementation,
@@ -407,26 +305,50 @@ function Home() {
                                 </RevealElement>
                             </div>
                             {/* Right col, Services */}
-                            <div className="col-span-7">
-                                <div className="grid gap-4 lg:grid-cols-2">
-                                    {services.map((service) => (
-                                        <ServiceCard
-                                            key={service.id}
-                                            service={service}
-                                        />
-                                    ))}
-                                </div>
+                            <div className="col-span-5 flex hidden lg:flex items-end justify-end">
+                                <Link
+                                    href={'#'}
+                                    className="group font-base relative flex h-14 items-center gap-2 overflow-hidden rounded-xl bg-primary px-8 text-white transition-all hover:scale-105 hover:shadow-[0_0_40px_-10px_rgba(0,166,244,0.8)]"
+                                >
+                                    <div className="absolute inset-0 bg-white/20 opacity-0 transition-opacity group-hover:opacity-100" />
+                                    <span className="relative z-10">
+                                        {t("Let's talk")}
+                                    </span>
+                                    <LuArrowUpRight
+                                        className="relative z-10"
+                                        size={22}
+                                    />
+                                </Link>
                             </div>
+                        </div>
+                        <div className="mt-10 flex flex-col">
+                            {services.map((service) => (
+                                <ServiceCard
+                                    key={service.id}
+                                    service={service}
+                                />
+                            ))}
+                        </div>
+                        <div className="flex items-end w-full lg:hidden mt-8">
+                                <Link
+                                    href={'#'}
+                                    className="group font-base relative flex h-14 items-center justify-center w-full gap-2 overflow-hidden rounded-xl bg-primary px-8 text-white transition-all hover:scale-105 hover:shadow-[0_0_40px_-10px_rgba(0,166,244,0.8)]"
+                                >
+                                    <div className="absolute inset-0 bg-white/20 opacity-0 transition-opacity group-hover:opacity-100" />
+                                    <span className="relative z-10">
+                                        {t("Let's talk")}
+                                    </span>
+                                    <LuArrowUpRight
+                                        className="relative z-10"
+                                        size={22}
+                                    />
+                                </Link>
                         </div>
                     </div>
                 </section>
                 {/* CASE STUDIES */}
-                <section
-                    id="work"
-                    className="relative z-10 flex flex-col items-center bg-card/30 lg:h-[calc(100vh-60px)]"
-                >
-                    <CaseStudies />
-                </section>
+
+                <CaseStudies />
 
                 {/* Tools & Tech Stack */}
                 <section className="relative z-10 flex flex-col items-center py-16 lg:py-28">
@@ -434,12 +356,12 @@ function Home() {
                         <div className="mx-auto mb-12 flex w-full max-w-6xl flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
                             <RevealElement>
                                 <div className="flex w-full flex-col items-start gap-4">
-                                    <div className="flex">
+                                    {/* <div className="flex">
                                         <span className="flex items-center gap-2 rounded-full border border-purple-500/30 bg-purple-500/10 px-3 py-1 text-xs font-semibold tracking-wide text-purple-500 uppercase shadow-[0_0_15px_-3px_rgba(124,58,237,0.3)]">
                                             Tools & Tech Stack
                                         </span>
-                                    </div>
-                                    <h2 className="text-3xl font-medium text-foreground lg:text-5xl/snug">
+                                    </div> */}
+                                    <h2 className="text-5xl font-medium text-foreground lg:text-5xl/snug">
                                         My Arsenal
                                     </h2>
                                     <p className="max-w-xl text-muted-foreground">
@@ -451,7 +373,7 @@ function Home() {
                             </RevealElement>
                             <Link
                                 href={`/${locale}/about`}
-                                className="group hidden items-center gap-2 rounded-full border border-border bg-foreground/5 px-5 py-2.5 text-sm font-medium text-foreground backdrop-blur-md transition-all hover:border-purple-500/50 hover:bg-purple-500/10 hover:text-purple-500 lg:flex"
+                                className="group hidden items-center justify-center gap-2 rounded-full border border-border bg-foreground/5 px-5 py-2.5 text-sm font-medium text-foreground backdrop-blur-md transition-all hover:border-purple-500/50 hover:bg-purple-500/10 hover:text-purple-500 lg:flex"
                             >
                                 Read more{' '}
                                 <BsArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

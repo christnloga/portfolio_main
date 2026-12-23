@@ -15,7 +15,7 @@ import {
     SheetTrigger,
 } from './ui/sheet';
 
-const Navbar = () => {
+const NavbarOld = () => {
     const { navbarLight } = useGlobal();
     const { url, props } = usePage();
     const locale = (props as any).locale || 'fr';
@@ -303,4 +303,4 @@ const Navbar = () => {
     );
 };
 
-export default Navbar;
+export default NavbarOld;

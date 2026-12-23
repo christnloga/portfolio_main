@@ -1,6 +1,6 @@
 import type { PropsWithChildren } from 'react';
 import Footer from '@/components/Footer';
-import Navbar from '@/components/Navbar';
+import Navbar from '@/components/nav-bar';
 import ScrollTop from '@/components/ScrollTop';
 
 const MainLayout = ({ children }: PropsWithChildren) => {

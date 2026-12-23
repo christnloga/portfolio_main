@@ -7,12 +7,16 @@ const ThemeToggle = () => {
 
     return (
         <button
-            onClick={() => updateAppearance(resolvedAppearance === 'dark' ? 'light' : 'dark')}
-            className="group relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl bg-foreground/5 transition-all hover:bg-foreground/10 active:scale-95"
+            onClick={() =>
+                updateAppearance(
+                    resolvedAppearance === 'dark' ? 'light' : 'dark',
+                )
+            }
+            className="group lg:rounded-0 relative flex h-full w-16 items-center justify-center overflow-hidden bg-foreground/5 transition-all hover:bg-foreground/10 active:scale-95"
             aria-label="Toggle theme"
         >
             <div className="absolute inset-0 bg-linear-to-br from-primary/10 to-purple-500/10 opacity-0 transition-opacity group-hover:opacity-100" />
-            
+
             <AnimatePresence mode="wait" initial={false}>
                 {resolvedAppearance === 'dark' ? (
                     <motion.div

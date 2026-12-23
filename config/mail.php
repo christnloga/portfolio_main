@@ -111,8 +111,8 @@ return [
     */
 
     'from' => [
-        'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
-        'name' => env('MAIL_FROM_NAME', 'Example'),
+        'address' => env('MAIL_FROM_ADDRESS', 'no-reply@exer-htc.com'),
+        'name' => env('MAIL_FROM_NAME', 'EXER Healthtech Consulting'),
     ],
 
 ];

@@ -13,7 +13,7 @@ const Header = () => {
     const { t } = useTranslation();
 
     return (
-        <header className="relative px-1 pt-1 lg:pt-1.5">
+        <header className="relative">
             {/* Global Animations */}
             <style
                 dangerouslySetInnerHTML={{
@@ -30,10 +30,10 @@ const Header = () => {
                 }}
             />
 
-            <div className="relative mb-5 overflow-hidden rounded-3xl border border-border bg-card/80 pt-[88px] backdrop-blur-xl lg:mb-10 dark:shadow-2xl">
+            <div className="relative overflow-hidden bg-card/80 pt-[88px] backdrop-blur-xl dark:shadow-2xl">
                 {/* Ambient Glows */}
-                <div className="pointer-events-none absolute -top-40 -left-40 h-96 w-96 rounded-full bg-primary/20 blur-[100px]" />
-                <div className="pointer-events-none absolute top-40 right-10 h-[500px] w-[500px] rounded-full bg-purple-500/10 blur-[120px]" />
+                {/* <div className="pointer-events-none absolute -top-40 -left-40 h-96 w-96 rounded-full bg-primary/20 blur-[100px]" />
+                <div className="pointer-events-none absolute top-40 right-10 h-[500px] w-[500px] rounded-full bg-purple-500/10 blur-[120px]" /> */}
 
                 {/* Subtle Grid Pattern */}
                 <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:24px_24px]" />
@@ -43,7 +43,7 @@ const Header = () => {
                         <div className="grid-cols-12 px-4 lg:grid">
                             {/* Content Column */}
                             <div className="col-span-6 flex flex-col gap-6 py-10 text-center lg:py-28 lg:text-left">
-                                <div className="relative mx-auto size-[280px] overflow-hidden rounded-3xl border border-border bg-primary/10 lg:hidden">
+                                <div className="relative mx-auto size-[280px] overflow-hidden bg-primary/10 lg:hidden">
                                     <motion.img
                                         style={{ scale }}
                                         className="absolute top-8 scale-115 saturate-0"
@@ -53,7 +53,7 @@ const Header = () => {
                                     <div className="absolute bottom-0 h-1/2 w-full bg-linear-to-t from-card to-transparent"></div>
                                 </div>
 
-                                <div className="flex w-full justify-center lg:justify-start">
+                                {/* <div className="flex w-full justify-center lg:justify-start">
                                     <span className="flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold tracking-wide text-primary uppercase shadow-[0_0_15px_-3px_rgba(0,166,244,0.3)]">
                                         <span className="relative flex h-2 w-2">
                                             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75"></span>
@@ -61,13 +61,13 @@ const Header = () => {
                                         </span>
                                         {t('Welcome to my domain')}
                                     </span>
-                                </div>
+                                </div> */}
 
                                 <div className="flex flex-col gap-2">
                                     <RevealElement>
                                         <h1 className="text-5xl font-bold text-foreground lg:text-7xl/tight">
                                             {t("I'm")}{' '}
-                                            <span className="bg-linear-to-r from-primary to-purple-500 bg-clip-text text-transparent">
+                                            <span className="text-primary">
                                                 nloga
                                             </span>
                                         </h1>
@@ -99,7 +99,7 @@ const Header = () => {
                                         }
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="group relative flex h-14 items-center gap-2 overflow-hidden rounded-xl bg-linear-to-r from-primary to-purple-500 px-8 font-semibold text-white transition-all hover:scale-105 hover:shadow-[0_0_40px_-10px_rgba(0,166,244,0.8)]"
+                                        className="group font-base relative flex h-14 items-center gap-2 overflow-hidden rounded-xl bg-primary px-8 text-white transition-all hover:scale-105 hover:shadow-[0_0_40px_-10px_rgba(0,166,244,0.8)]"
                                     >
                                         <div className="absolute inset-0 bg-white/20 opacity-0 transition-opacity group-hover:opacity-100" />
                                         <AiOutlinePhone
@@ -112,7 +112,7 @@ const Header = () => {
                                     </a>
                                     <a
                                         href={'#work'}
-                                        className="group flex h-14 items-center gap-2 rounded-xl border border-border bg-foreground/5 px-8 font-semibold text-foreground backdrop-blur-md transition-all hover:border-primary/20 hover:bg-foreground/10 hover:text-primary"
+                                        className="group font-base flex h-14 items-center gap-2 rounded-xl border border-primary bg-card px-8 text-foreground backdrop-blur-md transition-all hover:text-primary"
                                     >
                                         {t('See My Work')}
                                     </a>
@@ -130,7 +130,7 @@ const Header = () => {
                                 </div>
 
                                 {/* Revolving SDLC Icons Container */}
-                                <div className="absolute bottom-0 left-1/2 z-0 size-[600px] -translate-x-1/2 lg:translate-y-1/4">
+                                {/* <div className="absolute bottom-0 left-1/2 z-0 size-[600px] -translate-x-1/2 lg:translate-y-1/4">
                                     <div className="relative h-full w-full animate-[spin_50s_linear_infinite]">
                                         {[
                                             {
@@ -194,10 +194,10 @@ const Header = () => {
                                             </div>
                                         ))}
                                     </div>
-                                </div>
+                                </div> */}
 
                                 {/* Tech HUD Decorations */}
-                                <div className="pointer-events-none absolute inset-0 z-20">
+                                {/* <div className="pointer-events-none absolute inset-0 z-20">
                                     <div className="absolute top-20 right-10 flex animate-bounce items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 backdrop-blur-md">
                                         <div className="size-1.5 animate-pulse rounded-full bg-emerald-500" />
                                         <span className="text-[10px] font-bold tracking-tighter text-emerald-500 uppercase">
@@ -210,7 +210,7 @@ const Header = () => {
                                             DevOps Ready
                                         </span>
                                     </div>
-                                </div>
+                                </div> */}
 
                                 {/* Main Photo Container */}
                                 <div className="relative z-10 mt-10 flex flex-col lg:absolute lg:bottom-0 lg:mt-0">
@@ -218,7 +218,7 @@ const Header = () => {
                                         style={{ scale }}
                                         className="relative w-full overflow-hidden rounded-3xl"
                                     >
-                                        <div className="absolute inset-0 z-10 bg-linear-to-t from-card via-transparent to-transparent opacity-60" />
+                                        {/* <div className="absolute inset-0 z-10 bg-linear-to-t from-card via-transparent to-transparent opacity-60" /> */}
                                         <img
                                             className="object-cover object-bottom saturate-0 transition-all duration-700 hover:saturate-100"
                                             src="/my-photo-v2.png"
@@ -234,56 +234,6 @@ const Header = () => {
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-
-            {/* Social Links Footer Section */}
-            <div className="flex w-full justify-center">
-                <div className="flex lg:w-6xl">
-                    <RevealElement>
-                        <div className="flex items-center gap-4">
-                            <a
-                                target="_blank"
-                                href="https://github.com/christnloga"
-                                className="mb-11 flex size-10 shrink-0 overflow-hidden rounded-md transition-all duration-150 hover:bg-primary/5 hover:brightness-110 active:brightness-125"
-                            >
-                                <BsGithub
-                                    className="m-auto text-primary"
-                                    size={20}
-                                />
-                            </a>
-                            <a
-                                target="_blank"
-                                href="https://web.facebook.com/christ.nloga/?_rdc=1&_rdr#"
-                                className="mb-11 flex size-10 shrink-0 overflow-hidden rounded-md transition-all duration-150 hover:bg-primary/5 hover:brightness-110 active:brightness-125"
-                            >
-                                <FaFacebookF
-                                    className="m-auto text-primary"
-                                    size={20}
-                                />
-                            </a>
-                            <a
-                                target="_blank"
-                                href="https://www.linkedin.com/in/nloga-joseph-christ-7b1651194"
-                                className="mb-11 flex size-10 shrink-0 overflow-hidden rounded-md transition-all duration-150 hover:bg-primary/5 hover:brightness-110 active:brightness-125"
-                            >
-                                <FaLinkedinIn
-                                    className="m-auto text-primary"
-                                    size={20}
-                                />
-                            </a>
-                            <a
-                                target="_blank"
-                                href="https://x.com/_nloga"
-                                className="mb-11 flex size-10 shrink-0 overflow-hidden rounded-md transition-all duration-150 hover:bg-primary/5 hover:brightness-110 active:brightness-125"
-                            >
-                                <BsTwitterX
-                                    className="m-auto text-primary"
-                                    size={20}
-                                />
-                            </a>
-                        </div>
-                    </RevealElement>
                 </div>
             </div>
         </header>
