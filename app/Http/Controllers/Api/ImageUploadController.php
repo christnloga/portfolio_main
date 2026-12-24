@@ -20,7 +20,7 @@ class ImageUploadController extends Controller
             // Generate unique filename
             $fileName = Str::uuid().'.'.$file->getClientOriginalExtension();
 
-            $disk = app()->environment('production') ? 's3' : 'public';
+            $disk = app()->environment('production') ? 's3_images' : 'public';
             $path = $file->storeAs($folder, $fileName, $disk);
 
             if (! $path) {
