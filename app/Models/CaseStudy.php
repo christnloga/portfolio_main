@@ -34,6 +34,19 @@ class CaseStudy extends Model
         return app()->environment('production') ? 's3' : 'public';
     }
 
+    /**
+     * Get the configured storage URL prefix without requesting an object.
+     *
+     * S3 adapters require a non-empty object key when generating an object URL.
+     */
+    protected function getStorageBaseUrl(): string
+    {
+        $marker = '__storage_base_url_marker__';
+        $url = Storage::disk($this->getStorageDisk())->url($marker);
+
+        return substr($url, 0, -strlen($marker));
+    }
+
     protected function coverImageUrl(): Attribute
     {
         return Attribute::make(
@@ -58,7 +71,7 @@ class CaseStudy extends Model
                 }
                 
                 $value = preg_replace('/^https?:\/\/[^\/]+\/storage\//', '', $value);
-                $baseUrl = Storage::disk($this->getStorageDisk())->url('');
+                $baseUrl = $this->getStorageBaseUrl();
 
                 return str_replace($baseUrl, '', $value);
             }
@@ -74,7 +87,7 @@ class CaseStudy extends Model
                 }
                 $blocks = json_decode($value, true) ?? [];
 
-                $baseUrl = Storage::disk($this->getStorageDisk())->url('');
+                $baseUrl = $this->getStorageBaseUrl();
 
                 foreach ($blocks as &$block) {
                     if (in_array($block['type'], ['image', 'gallery']) && isset($block['data']['url'])) {
@@ -108,7 +121,7 @@ class CaseStudy extends Model
                     return json_encode([]);
                 }
 
-                $baseUrl = Storage::disk($this->getStorageDisk())->url('');
+                $baseUrl = $this->getStorageBaseUrl();
 
                 foreach ($blocks as &$block) {
                     if (in_array($block['type'], ['image', 'gallery']) && isset($block['data']['url'])) {
