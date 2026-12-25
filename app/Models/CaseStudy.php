@@ -31,7 +31,7 @@ class CaseStudy extends Model
 
     protected function getStorageDisk(): string
     {
-        return app()->environment('production') ? 's3_images' : 'public';
+        return app()->environment('production') ? 's3' : 'public';
     }
 
     protected function coverImageUrl(): Attribute
