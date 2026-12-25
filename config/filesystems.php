@@ -66,7 +66,7 @@ return [
             'secret' => env('AWS_SECRET_ACCESS_KEY'),
             'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
             'bucket' => 'portfolio-documents', // Hardcoded to your new private bucket
-            'url' => 'https://s3.christnloga.com/portfolio-documents',
+            'url' => 'https://s3.nloga.com/portfolio-documents',
             'endpoint' => env('AWS_ENDPOINT'),
             'use_path_style_endpoint' => env('AWS_USE_PATH_STYLE_ENDPOINT', false),
             'throw' => false,
@@ -78,7 +78,7 @@ return [
             'secret' => env('AWS_SECRET_ACCESS_KEY'),
             'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
             'bucket' => 'portfolio-images', // Hardcoded to your new private bucket
-            'url' => 'https://s3.christnloga.com/portfolio-images',
+            'url' => 'https://s3.nloga.com/portfolio-images',
             'endpoint' => env('AWS_ENDPOINT'),
             'use_path_style_endpoint' => env('AWS_USE_PATH_STYLE_ENDPOINT', false),
             'throw' => false,
@@ -90,7 +90,7 @@ return [
             'secret' => env('AWS_SECRET_ACCESS_KEY'),
             'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
             'bucket' => 'portfolio-videos', // Hardcoded to your new private bucket
-            'url' => 'https://s3.christnloga.com/portfolio-documents',
+            'url' => 'https://s3.nloga.com/portfolio-documents',
             'endpoint' => env('AWS_ENDPOINT'),
             'use_path_style_endpoint' => env('AWS_USE_PATH_STYLE_ENDPOINT', false),
             'throw' => false,

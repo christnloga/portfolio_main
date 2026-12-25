@@ -199,7 +199,7 @@ const Navbar = () => {
                         {/* CV Button */}
                         {/* <div className="relative z-10 hidden items-center gap-4 lg:flex">
                             <a
-                                href="https://s3.christnloga.com/portfolio-assets/Professional_Resume_Christ Nloga_v2.pdf"
+                                href="https://s3.nloga.com/portfolio-documents/Professional_Resume.pdf"
                                 className="group font-base relative flex items-center gap-2 overflow-hidden rounded-xl bg-black px-5 py-2.5 text-sm text-white/90 shadow-lg transition-all hover:scale-105 hover:shadow-[0_0_20px_-5px_rgba(0,166,244,0.5)] dark:bg-white dark:text-black"
                             >
                                 <div className="absolute inset-0 bg-white/20 opacity-0 transition-opacity group-hover:opacity-100" />
@@ -299,7 +299,7 @@ const Navbar = () => {
                                     </div>
 
                                     <a
-                                        href="https://s3.christnloga.com/portfolio-assets/Professional_Resume_Christ Nloga_v2.pdf"
+                                        href="https://s3.nloga.com/portfolio-documents/Professional_Resume.pdf"
                                         className="flex w-full items-center justify-center gap-3 rounded-2xl bg-linear-to-r from-primary to-purple-500 py-4 text-lg font-bold text-white shadow-xl shadow-primary/20"
                                     >
                                         <FileText className="h-5 w-5" />
